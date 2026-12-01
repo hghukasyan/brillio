@@ -1,0 +1,23 @@
+# Dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+backend/bin/
+.api.pid
+**/testdata/fuzz/
+*.exe
+
+
+# Tooling
+.DS_Store
+.env
+*.log
+.idea/
+.vscode/
+
+# Python leftovers (if any)
+**/__pycache__/
+.pytest_cache/
+.venv/
+brillio-listing-search.zip
